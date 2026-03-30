@@ -1,0 +1,42 @@
+[
+  {
+    "problem": "Why can't first time used car buyers verify car histories accurately?",
+    "category": "Automotive & Verifications"
+  },
+  {
+    "problem": "Why do freelance designers struggle with consistent international payments without exorbitant fees?",
+    "category": "Payments & Freelancing"
+  },
+  {
+    "problem": "Why is customer onboarding still a manual 3-day process for mid-sized enterprise SaaS?",
+    "category": "SaaS & Onboarding"
+  },
+  {
+    "problem": "Why don't D2C brands have a unified dashboard to track multi-channel return rates?",
+    "category": "E-Commerce Logistics"
+  },
+  {
+    "problem": "Why is it so difficult for remote teams to manage hardware asset procurement automatically?",
+    "category": "Remote Workspace"
+  },
+  {
+    "problem": "Why can't local pharmacies accurately predict fast-moving medicine stock shortages?",
+    "category": "Healthcare & Inventory"
+  },
+  {
+    "problem": "Why do event managers lack real-time transparent ticketing reconciliation?",
+    "category": "Events & Ticketing"
+  },
+  {
+    "problem": "Why is reconciling micro-transactions for gaming platforms still prone to accounting disparities?",
+    "category": "Gaming Payments"
+  },
+  {
+    "problem": "Why are small restaurant owners unable to dynamically discount inventory approaching expiry?",
+    "category": "Food & Beverage"
+  },
+  {
+    "problem": "Why do independent creators struggle to auto-split multi-collaborator streaming revenues?",
+    "category": "Creator Economy"
+  }
+]
